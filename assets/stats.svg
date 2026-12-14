@@ -22,17 +22,17 @@
 </style>
 <rect x="0.5" y="0.5" width="899" height="559" rx="12" class="card"/>
 <text x="30" y="46" class="fg title">jin-codes (Jin)</text>
-<text x="870" y="46" text-anchor="end" class="muted small">Updated 2026-12-13</text>
+<text x="870" y="46" text-anchor="end" class="muted small">Updated 2026-12-14</text>
 <rect x="30" y="70" width="158.4" height="84" rx="8" class="tile"/>
-<text x="44" y="102" class="fg big">978</text>
+<text x="44" y="102" class="fg big">980</text>
 <text x="44" y="124" class="muted small">Contributions (1y)</text>
 <rect x="200.4" y="70" width="158.4" height="84" rx="8" class="tile"/>
-<text x="214.4" y="102" class="fg big">918</text>
+<text x="214.4" y="102" class="fg big">919</text>
 <text x="214.4" y="124" class="muted small">Commits (all time)</text>
 <rect x="370.8" y="70" width="158.4" height="84" rx="8" class="tile"/>
-<text x="384.8" y="102" class="fg big">30</text>
+<text x="384.8" y="102" class="fg big">31</text>
 <text x="384.8" y="124" class="muted small">Repositories</text>
-<text x="384.8" y="141" class="muted tiny">8 public · 22 private</text>
+<text x="384.8" y="141" class="muted tiny">8 public · 23 private</text>
 <rect x="541.2" y="70" width="158.4" height="84" rx="8" class="tile"/>
 <text x="555.2" y="102" class="fg big">10</text>
 <text x="555.2" y="124" class="muted small">Pull requests (1y)</text>
@@ -40,31 +40,31 @@
 <text x="725.6" y="102" class="fg big">7</text>
 <text x="725.6" y="124" class="muted small">Stars</text>
 <text x="30" y="192" class="fg h2">Languages</text>
-<rect x="30.0" y="210" width="205.5" height="10" fill="#3178c6"/>
-<rect x="235.5" y="210" width="100.6" height="10" fill="#3572A5"/>
-<rect x="336.0" y="210" width="65.7" height="10" fill="#e34c26"/>
-<rect x="401.7" y="210" width="22.5" height="10" fill="#f1e05a"/>
-<rect x="424.2" y="210" width="4.5" height="10" fill="#663399"/>
+<rect x="30.0" y="210" width="206.2" height="10" fill="#3178c6"/>
+<rect x="236.2" y="210" width="100.1" height="10" fill="#3572A5"/>
+<rect x="336.2" y="210" width="65.3" height="10" fill="#e34c26"/>
+<rect x="401.6" y="210" width="22.4" height="10" fill="#f1e05a"/>
+<rect x="424.0" y="210" width="4.7" height="10" fill="#663399"/>
 <rect x="428.7" y="210" width="4.1" height="10" fill="#F05138"/>
-<rect x="432.7" y="210" width="7.3" height="10" fill="#8b949e"/>
+<rect x="432.8" y="210" width="7.2" height="10" fill="#8b949e"/>
 <circle cx="36" cy="245" r="6" fill="#3178c6"/>
-<text x="50" y="250" class="fg body">TypeScript <tspan class="muted">50.1%</tspan></text>
+<text x="50" y="250" class="fg body">TypeScript <tspan class="muted">50.3%</tspan></text>
 <circle cx="241" cy="245" r="6" fill="#3572A5"/>
-<text x="255" y="250" class="fg body">Python <tspan class="muted">24.5%</tspan></text>
+<text x="255" y="250" class="fg body">Python <tspan class="muted">24.4%</tspan></text>
 <circle cx="36" cy="275" r="6" fill="#e34c26"/>
-<text x="50" y="280" class="fg body">HTML <tspan class="muted">16.0%</tspan></text>
+<text x="50" y="280" class="fg body">HTML <tspan class="muted">15.9%</tspan></text>
 <circle cx="241" cy="275" r="6" fill="#f1e05a"/>
 <text x="255" y="280" class="fg body">JavaScript <tspan class="muted">5.5%</tspan></text>
 <circle cx="36" cy="305" r="6" fill="#663399"/>
-<text x="50" y="310" class="fg body">CSS <tspan class="muted">1.1%</tspan></text>
+<text x="50" y="310" class="fg body">CSS <tspan class="muted">1.2%</tspan></text>
 <circle cx="241" cy="305" r="6" fill="#F05138"/>
 <text x="255" y="310" class="fg body">Swift <tspan class="muted">1.0%</tspan></text>
 <circle cx="36" cy="335" r="6" fill="#8b949e"/>
 <text x="50" y="340" class="fg body">Other <tspan class="muted">1.8%</tspan></text>
 <text x="470" y="192" class="fg h2">Activity</text>
 <text x="870" y="192" text-anchor="end" class="muted small">weekly contributions, last year</text>
-<path d="M470.0 322.0 L477.7 322.0 L485.4 322.0 L493.1 322.0 L500.8 321.0 L508.5 322.0 L516.2 322.0 L523.8 322.0 L531.5 322.0 L539.2 322.0 L546.9 322.0 L554.6 322.0 L562.3 322.0 L570.0 319.0 L577.7 322.0 L585.4 322.0 L593.1 322.0 L600.8 322.0 L608.5 322.0 L616.2 322.0 L623.8 322.0 L631.5 322.0 L639.2 304.2 L646.9 322.0 L654.6 311.1 L662.3 319.0 L670.0 322.0 L677.7 322.0 L685.4 312.1 L693.1 317.0 L700.8 317.0 L708.5 310.1 L716.2 271.5 L723.8 304.2 L731.5 286.3 L739.2 309.1 L746.9 295.2 L754.6 318.0 L762.3 304.2 L770.0 302.2 L777.7 263.5 L785.4 287.3 L793.1 224.9 L800.8 212.0 L808.5 253.6 L816.2 229.8 L823.8 249.7 L831.5 270.5 L839.2 251.6 L846.9 312.1 L854.6 277.4 L862.3 317.0 L870.0 320.0 L870.0 322 L470 322 Z" class="area"/>
-<path d="M470.0 322.0 L477.7 322.0 L485.4 322.0 L493.1 322.0 L500.8 321.0 L508.5 322.0 L516.2 322.0 L523.8 322.0 L531.5 322.0 L539.2 322.0 L546.9 322.0 L554.6 322.0 L562.3 322.0 L570.0 319.0 L577.7 322.0 L585.4 322.0 L593.1 322.0 L600.8 322.0 L608.5 322.0 L616.2 322.0 L623.8 322.0 L631.5 322.0 L639.2 304.2 L646.9 322.0 L654.6 311.1 L662.3 319.0 L670.0 322.0 L677.7 322.0 L685.4 312.1 L693.1 317.0 L700.8 317.0 L708.5 310.1 L716.2 271.5 L723.8 304.2 L731.5 286.3 L739.2 309.1 L746.9 295.2 L754.6 318.0 L762.3 304.2 L770.0 302.2 L777.7 263.5 L785.4 287.3 L793.1 224.9 L800.8 212.0 L808.5 253.6 L816.2 229.8 L823.8 249.7 L831.5 270.5 L839.2 251.6 L846.9 312.1 L854.6 277.4 L862.3 317.0 L870.0 320.0" class="linepath"/>
+<path d="M470.0 322.0 L477.7 322.0 L485.4 322.0 L493.1 322.0 L500.8 321.0 L508.5 322.0 L516.2 322.0 L523.8 322.0 L531.5 322.0 L539.2 322.0 L546.9 322.0 L554.6 322.0 L562.3 322.0 L570.0 319.0 L577.7 322.0 L585.4 322.0 L593.1 322.0 L600.8 322.0 L608.5 322.0 L616.2 322.0 L623.8 322.0 L631.5 322.0 L639.2 304.2 L646.9 322.0 L654.6 311.1 L662.3 319.0 L670.0 322.0 L677.7 322.0 L685.4 312.1 L693.1 317.0 L700.8 317.0 L708.5 310.1 L716.2 271.5 L723.8 304.2 L731.5 286.3 L739.2 309.1 L746.9 295.2 L754.6 318.0 L762.3 304.2 L770.0 302.2 L777.7 263.5 L785.4 287.3 L793.1 224.9 L800.8 212.0 L808.5 253.6 L816.2 229.8 L823.8 249.7 L831.5 270.5 L839.2 251.6 L846.9 312.1 L854.6 277.4 L862.3 317.0 L870.0 318.0 L870.0 322 L470 322 Z" class="area"/>
+<path d="M470.0 322.0 L477.7 322.0 L485.4 322.0 L493.1 322.0 L500.8 321.0 L508.5 322.0 L516.2 322.0 L523.8 322.0 L531.5 322.0 L539.2 322.0 L546.9 322.0 L554.6 322.0 L562.3 322.0 L570.0 319.0 L577.7 322.0 L585.4 322.0 L593.1 322.0 L600.8 322.0 L608.5 322.0 L616.2 322.0 L623.8 322.0 L631.5 322.0 L639.2 304.2 L646.9 322.0 L654.6 311.1 L662.3 319.0 L670.0 322.0 L677.7 322.0 L685.4 312.1 L693.1 317.0 L700.8 317.0 L708.5 310.1 L716.2 271.5 L723.8 304.2 L731.5 286.3 L739.2 309.1 L746.9 295.2 L754.6 318.0 L762.3 304.2 L770.0 302.2 L777.7 263.5 L785.4 287.3 L793.1 224.9 L800.8 212.0 L808.5 253.6 L816.2 229.8 L823.8 249.7 L831.5 270.5 L839.2 251.6 L846.9 312.1 L854.6 277.4 L862.3 317.0 L870.0 318.0" class="linepath"/>
 <line x1="470" y1="322" x2="870" y2="322" class="axis"/>
 <text x="470" y="338" class="muted tiny">2025-12</text>
 <text x="870" y="338" text-anchor="end" class="muted tiny">2026-12</text>
@@ -88,7 +88,7 @@
 <rect x="270.2" y="483.6" width="15.1" height="10.4" rx="2" class="bar"/>
 <rect x="287.3" y="472.0" width="15.1" height="22.0" rx="2" class="bar"/>
 <rect x="304.3" y="474.9" width="15.1" height="19.1" rx="2" class="bar"/>
-<rect x="321.4" y="450.1" width="15.1" height="43.9" rx="2" class="bar"/>
+<rect x="321.4" y="449.5" width="15.1" height="44.5" rx="2" class="bar"/>
 <rect x="338.5" y="482.4" width="15.1" height="11.6" rx="2" class="bar"/>
 <rect x="355.6" y="480.7" width="15.1" height="13.3" rx="2" class="bar"/>
 <rect x="372.7" y="487.1" width="15.1" height="6.9" rx="2" class="bar"/>
