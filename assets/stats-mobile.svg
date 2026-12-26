@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="716" viewBox="0 0 300 716" role="img" aria-label="GitHub stats for jin-codes">
+<style>
+  :root { --bg:#ffffff; --border:#d0d7de; --tile:#f6f8fa; --fg:#1f2328; --muted:#656d76; --accent:#0969da; --axis:#d0d7de; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0d1117; --border:#30363d; --tile:#161b22; --fg:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --axis:#30363d; }
+  }
+  text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .card { fill: var(--bg); stroke: var(--border); }
+  .tile { fill: var(--tile); }
+  .fg { fill: var(--fg); }
+  .muted { fill: var(--muted); }
+  .title { font-size: 24px; font-weight: 600; }
+  .h2 { font-size: 15px; font-weight: 600; }
+  .big { font-size: 26px; font-weight: 700; }
+  .body { font-size: 14px; }
+  .small { font-size: 12px; }
+  .tiny { font-size: 11px; }
+  .area { fill: var(--accent); fill-opacity: 0.18; }
+  .linepath { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+  .bar { fill: var(--accent); }
+  .axis { stroke: var(--axis); stroke-width: 1; }
+  .m-title { font-size: 20px; font-weight: 600; }
+  .m-h2 { font-size: 16px; font-weight: 600; }
+  .m-big { font-size: 18px; font-weight: 700; }
+  .m-body { font-size: 14px; }
+  .m-text { font-size: 13px; }
+</style>
+<rect x="0.5" y="0.5" width="299" height="715" rx="12" class="card"/>
+<text x="16.0" y="34.0" class="fg m-title">jin-codes</text>
+<text x="16.0" y="54.0" class="muted m-text">Updated 2026-12-26</text>
+<rect x="16" y="68" width="268" height="36" rx="8" class="tile"/>
+<text x="28.0" y="91.0" class="fg m-text">Contributions (1y)</text>
+<text x="272.0" y="93.0" text-anchor="end" class="fg m-big">1,047</text>
+<rect x="16" y="110" width="268" height="36" rx="8" class="tile"/>
+<text x="28.0" y="133.0" class="fg m-text">Commits (all time)</text>
+<text x="272.0" y="135.0" text-anchor="end" class="fg m-big">975</text>
+<rect x="16" y="152" width="268" height="36" rx="8" class="tile"/>
+<text x="28.0" y="175.0" class="fg m-text">Repositories</text>
+<text x="272.0" y="177.0" text-anchor="end" class="fg m-big">35</text>
+<rect x="16" y="194" width="268" height="36" rx="8" class="tile"/>
+<text x="28.0" y="217.0" class="fg m-text">Pull requests (1y)</text>
+<text x="272.0" y="219.0" text-anchor="end" class="fg m-big">10</text>
+<rect x="16" y="236" width="268" height="36" rx="8" class="tile"/>
+<text x="28.0" y="259.0" class="fg m-text">Stars</text>
+<text x="272.0" y="261.0" text-anchor="end" class="fg m-big">7</text>
+<text x="16.0" y="302.0" class="fg m-h2">Languages</text>
+<rect x="16.0" y="314" width="195.7" height="10" fill="#e34c26"/>
+<rect x="211.7" y="314" width="36.9" height="10" fill="#3178c6"/>
+<rect x="248.6" y="314" width="19.1" height="10" fill="#3572A5"/>
+<rect x="267.7" y="314" width="12.6" height="10" fill="#f1e05a"/>
+<rect x="280.3" y="314" width="1.6" height="10" fill="#663399"/>
+<rect x="281.9" y="314" width="1.0" height="10" fill="#F05138"/>
+<rect x="282.6" y="314" width="1.4" height="10" fill="#8b949e"/>
+<circle cx="22" cy="341" r="6" fill="#e34c26"/>
+<text x="36.0" y="346.0" class="fg m-body">HTML</text>
+<text x="284.0" y="346.0" text-anchor="end" class="muted m-body">73.0%</text>
+<circle cx="22" cy="365" r="6" fill="#3178c6"/>
+<text x="36.0" y="370.0" class="fg m-body">TypeScript</text>
+<text x="284.0" y="370.0" text-anchor="end" class="muted m-body">13.8%</text>
+<circle cx="22" cy="389" r="6" fill="#3572A5"/>
+<text x="36.0" y="394.0" class="fg m-body">Python</text>
+<text x="284.0" y="394.0" text-anchor="end" class="muted m-body">7.1%</text>
+<circle cx="22" cy="413" r="6" fill="#f1e05a"/>
+<text x="36.0" y="418.0" class="fg m-body">JavaScript</text>
+<text x="284.0" y="418.0" text-anchor="end" class="muted m-body">4.7%</text>
+<circle cx="22" cy="437" r="6" fill="#663399"/>
+<text x="36.0" y="442.0" class="fg m-body">CSS</text>
+<text x="284.0" y="442.0" text-anchor="end" class="muted m-body">0.6%</text>
+<circle cx="22" cy="461" r="6" fill="#F05138"/>
+<text x="36.0" y="466.0" class="fg m-body">Swift</text>
+<text x="284.0" y="466.0" text-anchor="end" class="muted m-body">0.3%</text>
+<circle cx="22" cy="485" r="6" fill="#8b949e"/>
+<text x="36.0" y="490.0" class="fg m-body">Other</text>
+<text x="284.0" y="490.0" text-anchor="end" class="muted m-body">0.5%</text>
+<text x="16.0" y="530.0" class="fg m-h2">Activity</text>
+<text x="284.0" y="530.0" text-anchor="end" class="muted m-text">peak 113/week</text>
+<text x="16.0" y="550.0" class="muted m-text">weekly contributions, last year</text>
+<path d="M16.0 654.0 L21.2 654.0 L26.3 654.0 L31.5 653.2 L36.6 654.0 L41.8 654.0 L46.9 654.0 L52.1 654.0 L57.2 654.0 L62.4 654.0 L67.5 654.0 L72.7 654.0 L77.8 651.6 L83.0 654.0 L88.2 654.0 L93.3 654.0 L98.5 654.0 L103.6 654.0 L108.8 654.0 L113.9 654.0 L119.1 654.0 L124.2 639.7 L129.4 654.0 L134.5 645.2 L139.7 651.6 L144.8 654.0 L150.0 654.0 L155.2 646.0 L160.3 650.0 L165.5 650.0 L170.6 644.4 L175.8 613.4 L180.9 639.7 L186.1 625.3 L191.2 643.6 L196.4 632.5 L201.5 650.8 L206.7 639.7 L211.8 638.1 L217.0 607.0 L222.2 624.5 L227.3 575.9 L232.5 564.0 L237.6 599.0 L242.8 579.9 L247.9 595.9 L253.1 612.6 L258.2 597.5 L263.4 646.0 L268.5 614.2 L273.7 642.8 L278.8 634.9 L284.0 630.9 L284 654 L16 654 Z" class="area"/>
+<path d="M16.0 654.0 L21.2 654.0 L26.3 654.0 L31.5 653.2 L36.6 654.0 L41.8 654.0 L46.9 654.0 L52.1 654.0 L57.2 654.0 L62.4 654.0 L67.5 654.0 L72.7 654.0 L77.8 651.6 L83.0 654.0 L88.2 654.0 L93.3 654.0 L98.5 654.0 L103.6 654.0 L108.8 654.0 L113.9 654.0 L119.1 654.0 L124.2 639.7 L129.4 654.0 L134.5 645.2 L139.7 651.6 L144.8 654.0 L150.0 654.0 L155.2 646.0 L160.3 650.0 L165.5 650.0 L170.6 644.4 L175.8 613.4 L180.9 639.7 L186.1 625.3 L191.2 643.6 L196.4 632.5 L201.5 650.8 L206.7 639.7 L211.8 638.1 L217.0 607.0 L222.2 624.5 L227.3 575.9 L232.5 564.0 L237.6 599.0 L242.8 579.9 L247.9 595.9 L253.1 612.6 L258.2 597.5 L263.4 646.0 L268.5 614.2 L273.7 642.8 L278.8 634.9 L284.0 630.9" class="linepath"/>
+<line x1="16" y1="654" x2="284" y2="654" class="axis"/>
+<text x="16.0" y="672.0" class="muted m-text">2025-12</text>
+<text x="284.0" y="672.0" text-anchor="end" class="muted m-text">2026-12</text>
+<text x="16.0" y="700.0" class="muted m-text">Includes private repos (totals only)</text>
+</svg>
