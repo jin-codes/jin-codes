@@ -27,7 +27,7 @@ For people who use several AI tools and lose context between chats: Verilix save
 <a href="https://porticific.vercel.app/en">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/porticific-landing-mobile.webp" />
-    <img src="./assets/porticific-landing.webp" alt="Porticific landing page with a sample NVDA buy thesis: four claims, each marked Intact, Weakened or Broken" width="100%" />
+    <img src="./assets/porticific-landing.webp" alt="Porticific landing page with a sample COST buy thesis: four claims, each marked Intact, Weakened or Broken" width="100%" />
   </picture>
 </a>
 
