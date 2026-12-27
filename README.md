@@ -35,7 +35,9 @@ For individual investors who forget why they bought a stock: Porticific is a por
 
 [Open live site](https://porticific.vercel.app/en) · [Source](https://github.com/jin-codes/porticific-public)
 
-- 🪨 **Pebblic** (in progress): A small local decision model for agents
+### 🪨 Pebblic (in progress)
+
+A small local decision model for agents
 
 ## 🔗 Links
 
