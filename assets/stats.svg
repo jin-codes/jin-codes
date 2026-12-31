@@ -22,7 +22,7 @@
 </style>
 <rect x="0.5" y="0.5" width="899" height="559" rx="12" class="card"/>
 <text x="30" y="46" class="fg title">jin-codes (Jin)</text>
-<text x="870" y="46" text-anchor="end" class="muted small">Updated 2026-12-30</text>
+<text x="870" y="46" text-anchor="end" class="muted small">Updated 2026-12-31</text>
 <rect x="30" y="70" width="158.4" height="84" rx="8" class="tile"/>
 <text x="44" y="102" class="fg big">1,054</text>
 <text x="44" y="124" class="muted small">Contributions (1y)</text>
@@ -67,7 +67,7 @@
 <path d="M470.0 322.0 L477.7 322.0 L485.4 321.0 L493.1 322.0 L500.8 322.0 L508.5 322.0 L516.2 322.0 L523.8 322.0 L531.5 322.0 L539.2 322.0 L546.9 322.0 L554.6 319.1 L562.3 322.0 L570.0 322.0 L577.7 322.0 L585.4 322.0 L593.1 322.0 L600.8 322.0 L608.5 322.0 L616.2 322.0 L623.8 304.5 L631.5 322.0 L639.2 311.3 L646.9 319.1 L654.6 322.0 L662.3 322.0 L670.0 312.3 L677.7 317.1 L685.4 317.1 L693.1 310.3 L700.8 272.4 L708.5 304.5 L716.2 287.0 L723.8 309.3 L731.5 295.7 L739.2 318.1 L746.9 304.5 L754.6 302.5 L762.3 264.6 L770.0 286.0 L777.7 226.6 L785.4 212.0 L793.1 254.8 L800.8 231.5 L808.5 250.9 L816.2 271.4 L823.8 252.9 L831.5 312.3 L839.2 273.3 L846.9 308.4 L854.6 298.6 L862.3 292.8 L870.0 316.2" class="linepath"/>
 <line x1="470" y1="322" x2="870" y2="322" class="axis"/>
 <text x="470" y="338" class="muted tiny">2025-12</text>
-<text x="870" y="338" text-anchor="end" class="muted tiny">2026-12</text>
+<text x="870" y="338" text-anchor="end" class="muted tiny">2027-01</text>
 <text x="870" y="208" text-anchor="end" class="muted tiny">peak 113/week</text>
 <text x="30" y="374" class="fg h2">Commit hours</text>
 <text x="440" y="374" text-anchor="end" class="muted small">KST, recent commits</text>
